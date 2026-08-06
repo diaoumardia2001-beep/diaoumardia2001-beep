@@ -1,3 +1,7 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00FF88&height=200&section=header&text=Oumar%20Dia&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+
 <h1 align="center">Bonjour 👋, je suis Oumar Dia</h1>
 
 <h3 align="center">
@@ -21,7 +25,11 @@ Développeur d'applications | IA générative | Solutions mobiles et Web 🇨�
 </p>
 
 <br/>
+<p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Développeur+Full+Stack;Passionné+par+l'IA+générative;Construire+des+solutions+utiles+et+innovantes"/>
+</p>
 
+</div>
 ## 🚀 À propos de moi
 
 - 💻 Développeur d'applications passionné par la création de solutions numériques utiles
