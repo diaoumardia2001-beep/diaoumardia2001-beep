@@ -1,7 +1,7 @@
-<h1 align="center">Bonjour 👋, je suis Oumar Dia</h1>
+<h1 align="center">Bonjour, je suis Oumar Dia</h1>
 
 <h3 align="center">
-Développeur d'applications | IA générative | Solutions mobiles et Web 🇨🇮
+Développeur d'Applications | IA Générative | Solutions Web & Mobiles
 </h3>
 
 <p align="center">
@@ -18,59 +18,46 @@ Développeur d'applications | IA générative | Solutions mobiles et Web 🇨�
   <a href="https://github.com/diaoumardia2001-beep">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
+  <a href="mailto:diaoumardia2001@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
 <br/>
 
-## 🚀 À propos de moi
+## À propos de moi
 
-- 💻 Développeur d'applications passionné par la création de solutions numériques utiles
-- 🤖 Je m'intéresse à l'intelligence artificielle générative, aux LLM et aux systèmes RAG
-- 📱 Actuellement en apprentissage sur **Flutter & Dart** pour le développement mobile
-- 🌍 Je construis des solutions numériques depuis la Côte d'Ivoire 🇨🇮
-
-<br/>
-
-## 🔭 Je travaille actuellement sur
-
-**🚀 CivicAI Côte d'Ivoire**
-Assistant intelligent basé sur l'intelligence artificielle générative pour faciliter l'accès aux informations administratives.
+- **Développement d'applications :** Spécialisé dans la conception et le déploiement de solutions numériques sur mesure.
+- **Intelligence Artificielle :** Expertise croissante en IA générative, modélisation LLM et architectures RAG (Retrieval-Augmented Generation).
+- **Développement Mobile :** Conception d'applications mobiles multiplateformes avec Flutter et Dart.
+- **Localisation :** Basé en Côte d'Ivoire.
 
 <br/>
 
-## 👯 Collaboration
+## Projets et Réalisations
 
-Je cherche à collaborer sur :
-- 🤖 Applications alimentées par IA
-- 📱 Applications mobiles Flutter
-- 🌍 Solutions digitales innovantes
-- 🚀 Projets open source
+### CivicAI Côte d'Ivoire
+Assistant citoyen intelligent exploitant l'IA générative pour simplifier l'accès aux démarches et informations administratives.  
+**Technologies :** React · FastAPI · Gemini API · RAG · FAISS
 
-<br/>
+### Éburnia AI
+Plateforme d'expérimentation et d'intégration de solutions basées sur les grands modèles de langage (LLM).  
+**Technologies :** IA Générative · Modèles LLM · Applications Intelligentes
 
-## 🌱 J'apprends actuellement
-
-- Flutter & Dart
-- Generative AI
-- Large Language Models (LLM)
-- RAG (Retrieval Augmented Generation)
-- Développement d'applications mobiles
+### Medical Equipment Management
+Système web complet dédié à la gestion, au suivi et à la maintenance des équipements médicaux.  
+**Technologies :** Angular · Node.js · MySQL
 
 <br/>
 
-## 💬 Demandez-moi des informations sur
+## Domaines d'expertise et Collaboration
 
-Flutter • Angular • Node.js • IA générative • RAG • Développement d'applications
-
-<br/>
-
-## 📫 Me contacter
-
-📧 diaoumardia2001@gmail.com
+- **Collaborations recherchées :** Projets intégrant l'IA, développement d'applications mobiles Flutter, solutions numériques à fort impact et initiatives Open Source.
+- **Compétences clés :** Flutter, Angular, Node.js, IA Générative, RAG, Architecture logicielle.
 
 <br/>
 
-## 🛠️ Langages et outils
+## Langages et Outils
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,angular,nodejs,express,flutter,dart,php,python,mysql,sqlite,mongodb,git,github,docker,figma" />
@@ -78,24 +65,7 @@ Flutter • Angular • Node.js • IA générative • RAG • Développement d
 
 <br/>
 
-## 🚀 Projets
-
-### 🇨🇮 CivicAI Côte d'Ivoire
-Assistant citoyen intelligent basé sur l'IA générative.
-**Technologies :** React · FastAPI · Gemini · RAG · FAISS
-
-### 🤖 Éburnia AI
-Projet autour de l'intelligence artificielle générative.
-**Technologies :** Generative AI · LLM · Applications intelligentes
-
-### 🏥 Medical Equipment Management
-Application de gestion des équipements médicaux.
-**Technologies :** Angular · Node.js · MySQL
-
-<br/>
-
-## 📊 Statistiques GitHub
-
+## Statistiques GitHub
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=diaoumardia2001-beep&theme=tokyonight" alt="GitHub streak"/>
@@ -103,6 +73,6 @@ Application de gestion des équipements médicaux.
 
 <br/>
 
-## ⚡ Fun fact
+---
 
-Je crois que toute grande innovation commence par une idée simple et une première ligne de code 🚀
+> *"Toute grande innovation commence par une idée simple et une première ligne de code."*
