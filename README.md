@@ -98,10 +98,6 @@ Application de gestion des équipements médicaux.
 
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diaoumardia2001-beep&layout=compact&theme=tokyonight&cache_seconds=86400" alt="Top languages"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=diaoumardia2001-beep&theme=tokyonight" alt="GitHub streak"/>
 </p>
 
