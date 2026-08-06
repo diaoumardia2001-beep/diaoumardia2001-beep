@@ -145,7 +145,9 @@ Technologies :
 <img src="https://streak-stats.demolab.com?user=diaoumardia2001-beep&theme=tokyonight" />
 </p>
 
-
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=diaoumardia2001-beep&theme=tokyonight"/>
+</p>
 
 ## ⚡ Fun fact
 
