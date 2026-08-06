@@ -131,27 +131,18 @@ Technologies :
 
 
 
-# 📊 Statistiques GitHub
-
+<h3 align="left">📊 Statistiques GitHub</h3>
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=diaoumardia2001-bip&show_icons=true&theme=tokyonight" />
-
+<img src="https://github-readme-stats.vercel.app/api?username=diaoumardia2001-beep&show_icons=true&theme=tokyonight" />
 </p>
 
-
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diaoumardia2001-bip&layout=compact&theme=tokyonight" />
-
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diaoumardia2001-beep&layout=compact&theme=tokyonight" />
 </p>
 
-
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=diaoumardia2001-bip&theme=tokyonight" />
-
+<img src="https://streak-stats.demolab.com?user=diaoumardia2001-beep&theme=tokyonight" />
 </p>
 
 
