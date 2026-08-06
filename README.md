@@ -96,12 +96,6 @@ Application de gestion des équipements médicaux.
 
 ## 📊 Statistiques GitHub
 
-## 📊 Statistiques GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=diaoumardia2001-beep&show_icons=true&theme=tokyonight&cache_seconds=86400" alt="Statistiques GitHub" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diaoumardia2001-beep&layout=compact&theme=tokyonight&cache_seconds=86400" alt="Principales langues" width="48%"/>
-</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diaoumardia2001-beep&layout=compact&theme=tokyonight&cache_seconds=86400" alt="Top languages"/>
