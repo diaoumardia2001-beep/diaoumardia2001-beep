@@ -1,35 +1,47 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00FF88&height=200&section=header&text=Oumar%20Dia&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00FF88&height=220&section=header&text=Oumar%20Dia&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-<h1 align="center">Bonjour 👋, je suis Oumar Dia</h1>
+<h1 align="center">
+Bonjour 👋, je suis Oumar Dia
+</h1>
 
 <h3 align="center">
-Développeur d'applications | IA générative | Solutions mobiles et Web 🇨🇮
+🚀 Développeur d'applications | 🤖 IA générative | 📱 Solutions mobiles et Web 🇨🇮
 </h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=diaoumardia2001-beep&label=Profile%20views&color=blue&style=flat" alt="profile views"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Développeur+Full+Stack+en+devenir;Passionné+par+l'IA+générative;Créer+des+solutions+numériques+utiles;Construire+depuis+la+Côte+d'Ivoire+🇨🇮"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/oumar-dia-4a2520338">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.kaggle.com/diaoumardia">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
-  </a>
-  <a href="https://github.com/diaoumardia2001-beep">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=diaoumardia2001-bip&label=Profile%20views&color=8A2BE2&style=flat" alt="profile views"/>
 </p>
 
-<br/>
-<p>
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Développeur+Full+Stack;Passionné+par+l'IA+générative;Construire+des+solutions+utiles+et+innovantes"/>
+<p align="center">
+
+<a href="https://www.linkedin.com/in/oumar-dia-4a2520338">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.kaggle.com/diaoumardia">
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+</a>
+
+<a href="https://github.com/diaoumardia2001-bip">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="mailto:diaoumardia2001@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
 </p>
 
 </div>
+
+<br/>
+
 ## 🚀 À propos de moi
 
 - 💻 Développeur d'applications passionné par la création de solutions numériques utiles
